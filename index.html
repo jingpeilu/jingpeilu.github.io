@@ -1,327 +1,68 @@
-<!DOCTYPE HTML>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <!-- Hi, Jon Here. Please DELETE the two <script> tags below if you use this HTML, otherwise my analytics will track your page -->
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-7580334-2"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'UA-7580334-2');
-  </script>
-
-  <title>Jingpei Lu</title>
-  
-  <meta name="author" content="Jingpei Lu">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <title>Jingpei Lu</title>
+  <meta name="description" content="Jingpei Lu works on robot learning and surgical automation at Intuitive Surgical. Research interests include computer vision, robot learning, and autonomous robotic systems.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #faf9f6;
+      --ink: #252724;
+      --accent: #285d59;
+      --line: #92aaa6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #171a19;
+        --ink: #ebece7;
+        --accent: #93d6c9;
+        --line: #637f79;
+      }
+    }
+    body {
+      box-sizing: border-box;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      margin: 0;
+      padding: 2rem 1.5rem;
+      background: var(--paper);
+      color: var(--ink);
+      font: clamp(1.125rem, 1rem + 0.55vw, 1.5rem)/1.6 "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    main { max-width: 52ch; }
+    p { margin: 0; }
+    a {
+      color: inherit;
+      text-decoration: underline 1px var(--line);
+      text-underline-offset: 0.18em;
+      transition: color 150ms, text-decoration-color 150ms;
+    }
+    nav {
+      margin-top: 1.3em;
+      color: var(--accent);
+      font-size: 0.85em;
+    }
+    nav a { text-decoration-color: transparent; }
+    nav span { margin: 0 0.5em; }
+    a:hover, a:focus-visible {
+      color: var(--accent);
+      text-decoration-color: currentColor;
+    }
+  </style>
 </head>
-
 <body>
-  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr style="padding:0px">
-      <td style="padding:0px">
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr style="padding:0px">
-            <td style="padding:2.5%;width:63%;vertical-align:middle">
-              <p style="text-align:center">
-                <name>Jingpei Lu</name>
-              </p>
-              <p>I graduated from UC San Diego with a PhD, where I worked at <a href="https://www.ucsdarclab.com/">Advanced Robotics and Controls Lab (ARClab)</a>, advised by Prof. Michael Yip. 
-                I also received my B.S./M.S degree in Electrical Engineering from UC San Diego.</p>
-              
-              <p style="text-align:center">
-                <a href="https://scholar.google.com/citations?user=XjzwVdsAAAAJ&hl=en">Google Scholar</a> &nbsp/&nbsp
-                <a href="mailto:jil360@ucsd.edu">Email</a> &nbsp/&nbsp
-                <a href="https://www.linkedin.com/in/jingpei-lu/">LinkedIn</a> 
-            </td>
-            <td style="padding:2.5%;width:40%;max-width:40%">
-              <img style="width:60%;max-width:60%" alt="profile photo" src="images/jingpei.jpg" class="hoverZoomLink"></a>
-            </td>
-          </tr>
-        </tbody></table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Research</heading>
-              <p> My research interests lie in the fields of Computer Vision and Robotics. 
-                During my work, I have focused on state estimation, 3D reconstruction, and their applications in space and surgical robots.
-              </p>
-            </td>
-          </tr>
-        </tbody></table>
-        
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='images/based.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>BASED: Bundle-Adjusting Surgical Endoscopic Dynamic Video Reconstruction using Neural Radiance Fields
-                </papertitle>
-              </a>
-              <br>
-              Shreya Saha, Zekai Liang, Shan Lin, <b>Jingpei Lu</b>, Michael Yip, Sainan Liu
-              <br>
-              <i>IEEE/CVF Winter Conference on Applications of Computer Vision</i> (WACV), 2025
-              <br>
-              [<a href="https://arxiv.org/abs/2309.15329">arXiv</a>]
-              <p></p>
-            </td>
-          </tr> 
-
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='images/superpm.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>SuPerPM: A Large Deformation-Robust Surgical Perception Framework Based on Deep Point Matching Learned from Physical Constrained Simulation Data
-                </papertitle>
-              </a>
-              <br>
-              Shan Lin, Albert J. Miao, Ali Alabiad, Fei Liu, Kaiyuan Wang, <b>Jingpei Lu</b>, Florian Richter, Michael C. Yip
-              <br>
-              <i>IEEE/RSJ International Conference on Intelligent Robots and Systems</i> (IROS), 2024
-              <br>
-              [<a href="https://arxiv.org/abs/2309.13863">arXiv</a>]
-              <p></p>
-            </td>
-          </tr> 
-
-
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='images/snake.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>Tracking Snake-Like Robots in the Wild Using Only a Single Camera
-                </papertitle>
-              </a>
-              <br>
-              <b>Jingpei Lu</b>, Florian Richter, Shan Lin, Michael C. Yip
-              <br>
-              <i>IEEE Conference on Robotics and Automation</i> (ICRA), 2024
-              <br>
-              [<a href="https://arxiv.org/abs/2309.15700">arXiv</a>]
-              <p></p>
-            </td>
-          </tr> 
-
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='images/baangp.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>BAA-NGP: Bundle-Adjusting Accelerated Neural Graphics Primitives
-                </papertitle>
-              </a>
-              <br>
-              Sainan Liu, Shan Lin, <b>Jingpei Lu</b>, Alexey Supikov, Michael Yip
-              <br>
-              <i>IEEE/CVF Conference on Computer Vision and Pattern Recognition</i> (CVPR) Workshops, 2024
-              <br>
-              [<a href="https://arxiv.org/abs/2309.15700">arXiv</a>]
-              <p></p>
-            </td>
-          </tr> 
-
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='images/homoset.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>HemoSet: The First Blood Segmentation Dataset for Automation of Hemostasis Management
-                </papertitle>
-              </a>
-              <br>
-              Albert J. Miao Shan Lin, <b>Jingpei Lu</b>, Florian Richter, Benjamin Ostrander, Emily K. Funk, Ryan K. Orosco, Michael C. Yip
-              <br>
-              <i>International Symposium on Medical Robotics</i> (ISMR), 2024
-              <br>
-              Best Student Paper Award
-              <br>
-              [<a href="https://arxiv.org/abs/2403.16286">arXiv</a>]
-              <p></p>
-            </td>
-          </tr> 
-
-            <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='images/ctrnet.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>Markerless Camera-to-Robot Pose Estimation via Self-supervised Sim-to-Real Transfer
-                </papertitle>
-              </a>
-              <br>
-              <b>Jingpei Lu</b>, Florian Richter, Michael C. Yip
-              <br>
-              <i>IEEE/CVF Conference on Computer Vision and Pattern Recognition</i> (CVPR), 2023
-              <br>
-              [<a href="https://arxiv.org/abs/2302.14332">arXiv</a>] [<a href="https://github.com/jingpeilu/CtRNet-robot-pose-estimation">code</a>] [<a href="https://sites.google.com/ucsd.edu/ctrnet/home">website</a>]
-              <p></p>
-            </td>
-          </tr> 
-          
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='images/pbd_dlo.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>Differentiable Robotic Manipulation of Deformable Rope-like Objects Using Compliant Position-based Dynamics
-                </papertitle>
-              </a>
-              <br>
-              Fei Liu*, Entong Su*, <b>Jingpei Lu</b>, Mingen Li, Michael C. Yip (* Equal contributions)
-              <br>
-              <i>IEEE Robotics and Automation Letters</i> (RA-L), March 2023
-              <br>
-              [<a href="https://arxiv.org/abs/2202.09714">arXiv</a>]
-              <p></p>
-            </td>
-          </tr> 
-
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='images/diff_render_shape.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>Image-based Pose Estimation and Shape Reconstruction for Robot Manipulators and Soft, Continuum Robots via Differentiable Rendering
-                </papertitle>
-              </a>
-              <br>
-              <b>Jingpei Lu</b>*, Fei Liu*, Cedric Girerd, Michael C. Yip (* Equal contributions)
-              <br>
-              <i>IEEE Conference on Robotics and Automation</i> (ICRA), 2023
-              <br>
-              [<a href="https://arxiv.org/abs/2302.14039">arXiv</a>]
-              <p></p>
-            </td>
-          </tr> 
-
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='images/semantic_super.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>Semantic-SuPer: A Semantic-aware Surgical Perception Framework for Endoscopic Tissue Classification, Reconstruction, and Tracking
-                </papertitle>
-              </a>
-              <br>
-              Shan Lin, Albert J. Miao, <b>Jingpei Lu</b>, Shunkai Yu, Zih-Yun Chiu, Florian Richter, Michael C. Yip
-              <br>
-              <i>IEEE Conference on Robotics and Automation</i> (ICRA), 2023
-              <br>
-              [<a href="https://arxiv.org/abs/2210.16674">arXiv</a>][<a href="https://github.com/ucsdarclab/Python-SuPer">code</a>]
-              <p></p>
-            </td>
-          </tr> 
-
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='images/baxter.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>Pose Estimation for Robot Manipulators via Keypoint Optimization and Sim-to-Real Transfer
-                </papertitle>
-              </a>
-              <br>
-              <b>Jingpei Lu</b>, Florian Richter, Michael C. Yip
-              <br>
-              <i>IEEE Robotics and Automation Letters</i> (RA-L), vol. 7, no. 2, pp. 4622-4629, April 2022
-              <br>
-              [<a href="https://arxiv.org/abs/2010.08054">arXiv</a>] [<a href="https://sites.google.com/ucsd.edu/keypoint-optimization/home">website</a>]
-              <p></p>
-            </td>
-          </tr> 
-
-            <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                      <img src='images/tool_tracking.png' width="180">
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                    <papertitle>Robotic Tool Tracking under Partially Visible Kinematic Chain: A Unified Approach
-                    </papertitle>
-                  </a>
-                  <br>
-                  Florian Richter, <b>Jingpei Lu</b>, Ryan K. Orosco, Michael C. Yip
-                  <br>
-                  <em>IEEE Transactions on Robotics</em> (T-RO), vol. 38, no. 3, pp. 1653-1670, June 2022
-                  <br>
-                  [<a href="https://arxiv.org/abs/2102.06235">arXiv</a>] [<a href="https://github.com/ucsdarclab/surgical_tool_tracking">code</a>]
-                  <p></p>
-                </td>
-              </tr> 
-
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                <img src='images/real2sim.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>Real-to-Sim Registration of Deformable Soft Tissue with Position-Based Dynamics for Surgical Robot Autonomy
-                </papertitle>
-              </a>
-              <br>
-              Fei Liu, Zihan Li, Yunhai Han, <b>Jingpei Lu</b>, Florian Richter, Michael C. Yip
-              <br>
-        <em>IEEE Conference on Robotics and Automation</em> (ICRA), 2021  
-              <br>
-              [<a href="https://arxiv.org/abs/2011.00800">arXiv</a>]
-              <p></p>
-            </td>
-          </tr> 
-
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                <img src='images/super_deep.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>SuPer Deep: A Surgical Perception Framework for Robotic Tissue Manipulation using Deep Learning for Feature Extraction</papertitle>
-              </a>
-              <br>
-              <b>Jingpei Lu</b>*, Ambareesh Jayakumari*, Florian Richter, Yang Li, Michael C. Yip (* Equal contributions) 
-              <br>
-              <em>IEEE Conference on Robotics and Automation</em> (ICRA), 2021  
-              <br>
-              [<a href="https://arxiv.org/abs/2003.03472">arXiv</a>]
-              <p></p>
-            </td>
-          </tr> 
-
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-                <img src='images/super.png' width="180">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <papertitle>SuPer: A Surgical Perception Framework for Endoscopic Tissue Manipulation with Surgical Robotics</papertitle>
-              </a>
-              <br>
-              Yang Li*, Florian Richter*, <b>Jingpei Lu</b>, Emily K. Funk, Ryan K. Orosco, Jianke Zhu, Michael C. Yip (* Equal contributions)
-              <br>
-              <i>IEEE Robotics and Automation Letters</i> (RA-L), vol. 5, no. 2, pp. 2294-2301, April 2020
-              <br>
-              [<a href="https://arxiv.org/abs/1909.05405">arXiv</a>] [<a href="https://sites.google.com/ucsd.edu/super-framework/home">website</a>]
-              <p></p>
-            </td>
-          </tr> 
-          
-
-        </tbody></table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <td style="padding:0px">
-              <br>
-              <p style="text-align:right;font-size:small;">
-                Website templete from <a href="https://github.com/jonbarron/jonbarron_website">here</a>.
-              </p>
-            </td>
-          </tr>
-        </tbody></table>
-      </td>
-    </tr>
-  </table>
+  <main>
+    <p>I'm <strong>Jingpei Lu</strong>. I work on robot learning and surgical automation at <a href="https://www.intuitive.com/en-us">Intuitive Surgical</a>. My research spans computer vision, robot learning, and autonomous robotic systems, with the goal of helping surgeons and improving patient outcomes. I earned my PhD from <a href="https://ucsd.edu/">UC San Diego</a>, where I worked with Professor <a href="https://yip.eng.ucsd.edu/">Michael Yip</a> in the Advanced Robotics and Controls Lab.</p>
+    <nav aria-label="Profiles">
+      <a href="https://scholar.google.com/citations?user=XjzwVdsAAAAJ&amp;hl=en">Google Scholar</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.linkedin.com/in/jingpei-lu/">LinkedIn</a>
+    </nav>
+  </main>
 </body>
-
 </html>
